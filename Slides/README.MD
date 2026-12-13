@@ -1,1 +1,0 @@
-Slides for CCPS 721: Introduction to Artificial Intelligence, Chang School of Continuing Education, Toronto Metropolitan University, Canada. Based on the original set of course slides by Ilkka Kokkarinen, updated and improved by Claude Opus 5.5 in December 2026.
